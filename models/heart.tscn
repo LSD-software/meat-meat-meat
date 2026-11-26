@@ -5,15 +5,20 @@
 [ext_resource type="Texture2D" uid="uid://cf53v23eleyio" path="res://textures/heart/Heart_Tex_normal.png" id="3_5wfgc"]
 [ext_resource type="Texture2D" uid="uid://c8583qwh0j6jx" path="res://textures/heart/Heart_Tex_metallicRoughness.png" id="4_l5lq0"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fuavt"]
-albedo_color = Color(1, 0.7193896, 0.6908362, 1)
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_han6u"]
 albedo_texture = ExtResource("2_4weym")
 roughness = 0.0
 roughness_texture = ExtResource("4_l5lq0")
 normal_enabled = true
 normal_texture = ExtResource("3_5wfgc")
 
-[node name="Sketchfab_Scene" unique_id=1104504886 instance=ExtResource("1_han6u")]
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_han6u"]
+points = PackedVector3Array(0.70622414, -1.0889509, 0.14373486, -1.1198925, -0.22466542, -0.24048622, -1.111426, -0.22274153, 0.23886459, 0.4473204, 1.6464809, -0.20963883, -0.01441088, -0.17595887, 0.95897406, -0.826388, 1.4424736, 0.4524868, 0.5493839, 0.93293446, -0.821481, 1.0590429, 0.6778456, 0.24865915, 0.13085464, -1.5292995, -0.09710258, -0.6350554, 0.3978196, -0.76393586, 0.601291, -0.74231327, -0.52010816, -0.632141, -0.83962137, 0.6660413, -0.67340255, 1.4424736, -0.20963883, -0.6318017, -0.9340253, -0.42650443, 0.3674722, -1.2256447, 0.52555543, -0.52041703, 1.5443177, 0.50348866, 0.6512279, 1.4932361, -0.66847557, -0.8188611, 0.20478362, 0.71081823, 0.27125, -0.60386187, -0.6665077, 0.79638374, -0.55622435, -0.38101313, -0.82970774, -0.8957716, 0.33561316, 0.17520364, 0.7281144, 0.7133373, 0.6421217, -0.547369, 0.565131, 0.08286584, -1.5342447, 0.24108371, -1.016389, 0.15859851, -0.47675103, 0.42189065, -1.4366136, -0.19439055, -0.25251624, -0.60287184, 0.9047464, -0.39440632, -0.8393482, -0.5691132, -0.6373648, -1.0872096, -0.19162996, 0.71116054, 1.0786897, -0.6773895, 0.64534223, 0.8644615, 0.425977, -0.25227198, 0.15801229, 0.9037087)
 
-[node name="hart_ZBrush_defualt_group_Heart Tex_0" parent="Sketchfab_model/15db5831532f4e549f3754b7e60321e4_fbx/RootNode/hart_ZBrush_defualt_group" parent_id_path=PackedInt32Array(537327315) index="0" unique_id=580696618]
-surface_material_override/0 = SubResource("StandardMaterial3D_fuavt")
+[node name="Sketchfab_Scene" unique_id=315196979 instance=ExtResource("1_han6u")]
+
+[node name="hart_ZBrush_defualt_group_Heart Tex_0" parent="Sketchfab_model/15db5831532f4e549f3754b7e60321e4_fbx/RootNode/hart_ZBrush_defualt_group" parent_id_path=PackedInt32Array(1172397854) index="0" unique_id=1948030649]
+surface_material_override/0 = SubResource("StandardMaterial3D_han6u")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Sketchfab_model/15db5831532f4e549f3754b7e60321e4_fbx/RootNode/hart_ZBrush_defualt_group" parent_id_path=PackedInt32Array(1172397854) index="1" unique_id=978983884]
+shape = SubResource("ConvexPolygonShape3D_han6u")
